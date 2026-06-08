@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب احترافي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="signup-card">
+        <div class="card-header">
+            <h2>ابدأ رحلتك معنا</h2>
+            <p>أنشئ حسابك المجاني في ثوانٍ</p>
+        </div>
+        
+        <form id="signupForm" novalidate>
+            
+            <div class="input-field">
+                <i class="fa-regular fa-user input-icon"></i>
+                <input type="text" id="username" required placeholder=" ">
+                <label>الاسم الكامل</label>
+                <div class="bar"></div>
+            </div>
+
+            <div class="input-field">
+                <i class="fa-regular fa-envelope input-icon"></i>
+                <input type="email" id="email" required placeholder=" ">
+                <label>البريد الإلكتروني</label>
+                <div class="bar"></div>
+            </div>
+
+            <div class="input-field">
+                <i class="fa-regular fa-lock input-icon"></i>
+                <input type="password" id="password" required placeholder=" ">
+                <label>كلمة المرور</label>
+                <div class="bar"></div>
+            </div>
+
+            <div class="input-field">
+                <i class="fa-solid fa-shield-halved input-icon"></i>
+                <input type="password" id="confirmPassword" required placeholder=" ">
+                <label>تأكيد كلمة المرور</label>
+                <div class="bar"></div>
+                <span id="error-message" class="error-bubble"></span>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                <span>إنشاء الحساب</span>
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
